@@ -1,5 +1,10 @@
 # Token Radar — make.fun bounty `token-radar-01`
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Anuelss/makefun-token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Anuelss/makefun-token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+
 A token launch radar: 198 pre-token protocols ranked by an implied value derived only from the
 sealed DefiLlama snapshot (`/input/snapshot.json`). Model `radar-2`:
 
@@ -40,3 +45,8 @@ Taken with headless Chrome at 1280×900 from `out/dashboard/index.html`:
 - `dashboard/` — the offline page: `index.html`, `app.css`, `app.js` (sortable/filterable board,
   detail dialog, live-token view, model sandbox that recomputes implied values live).
 - `screenshots/` — the three screenshots above.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
+
